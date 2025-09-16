@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ctas",
+  "info": {
+    "singularName": "cta",
+    "pluralName": "ctas",
+    "displayName": "cta"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "link",
+        "route",
+        "act"
+      ]
+    },
+    "shapeType": {
+      "type": "enumeration",
+      "enum": [
+        "menu",
+        "button"
+      ]
+    }
+  }
+}

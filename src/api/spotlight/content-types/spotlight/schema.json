@@ -1,0 +1,67 @@
+{
+  "kind": "singleType",
+  "collectionName": "spotlights",
+  "info": {
+    "singularName": "spotlight",
+    "pluralName": "spotlights",
+    "displayName": "Spotlight"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "mainDescription": {
+      "type": "text"
+    },
+    "subDescription": {
+      "type": "text"
+    },
+    "availibilityStatus": {
+      "type": "enumeration",
+      "enum": [
+        "Available",
+        "Fully Busy",
+        "Partially Available"
+      ]
+    },
+    "noticePeriod": {
+      "type": "enumeration",
+      "enum": [
+        "immediately",
+        "Two Weeks",
+        "Three Months",
+        "Other"
+      ]
+    },
+    "profileImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "profileImageHover": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "social_links": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::social-link.social-link"
+    },
+    "resume": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "files"
+      ]
+    }
+  }
+}
